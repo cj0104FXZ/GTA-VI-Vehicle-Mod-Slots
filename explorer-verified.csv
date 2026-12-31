@@ -1,0 +1,444 @@
+Hash,中文名称,English Name
+0x00C20479,贴花与覆盖图案,Body graphics and overlays
+0x0151FE4D,车身主体贴纸,Main panel decals
+0x03E81640,浮筒改色,Pontoon color
+0x04266861,船舱氛围灯,Boat cabin mood lighting
+0x04666208,底盘螺栓改色,Chassis bolts color
+0x050257B2,后杠配件,Rear bumper add-ons
+0x053B12E3,车把握套改色,Handlebar grip color
+0x058F495F,装饰件1饰条改色,Cabin decor 1 trims color
+0x05B54C9B,可用座位,Seat availability
+0x0642402B,固定线缆改色,Fixed lines color
+0x07A2ACF0,车内脚垫改色,Cabin floor mat color
+0x07E6C5F6,内饰材质,Cabin surface material
+0x082BEB2B,发动机磨损状态,Engine wear level
+0x086FAB61,贴花与覆盖图案,Body graphics and overlays
+0x08C08BC7,行车记录仪,Dashboard camera
+0x09A929C8,后拨链器改色,Rear gear derailleur color
+0x0A36E558,货厢面板／厢壁,Cargo bed wall panels
+0x0A914213,悬架行程调节件改色,Suspension travel adjust color
+0x0AB3D718,前灯罩,Headlamp shields
+0x0BAB5A80,转向拉杆改色,Steering rod color
+0x0C3AE2F2,储气罐改色,Air tank color
+0x0D66E508,传动螺栓改色,Drive bolts color
+0x0E44DA24,悬架减振器3改色,Shock absorber 3 color
+0x0F8F5950,货厢帆布绑带,Bed cover tie-downs
+0x1010AFC8,发动机SP盖2改色,Engine SP cover 2 color
+0x10D5FCF9,车顶内衬改色,Cabin roof lining color
+0x128AD272,改装座椅中央改色,Cabin mod seat center color
+0x138849D7,连接件改色,Fittings color
+0x138DFF3F,车顶材质,Roof surface finish
+0x139A5752,左侧踏板,Left running boards
+0x142F3ECC,统一胎侧高度,Shared tire sidewall height
+0x1467A9B0,桅杆／帆桁改色,Mast / boom color
+0x15C9EA96,节气门蝶阀改色,Butterfly valve color
+0x15CEB2AA,后部霓虹灯,Rear neon lighting
+0x166CA9CA,皮卡尾门贴膜,Pickup tailgate graphics
+0x1713BFAF,制动卡钳,Brake caliper selection
+0x18729F39,行李厢配件,Luggage compartment add-ons
+0x18ACF659,前车牌,Front number plate
+0x1966440B,车顶颜色,Roof paint color
+0x1ACE9851,左侧头枕贴纸,Left headrest decals
+0x1B69FD33,前杠警报器,Front bumper siren setup
+0x1BFB7787,旋翼饰边改色,Rotor trim edge color
+0x1C85A733,全车涂鸦,All-over graffiti
+0x1D2D47B8,方向盘配置,Steering wheel layout
+0x1D62311D,发动机装饰件改色,Engine dressings color
+0x1FD596CB,副色漆面效果,Secondary paint finish type
+0x1FD9D815,防翘头杆改色,Chassis wheelie bar color
+0x20DF7F59,悬架减振器2改色,Shock absorber 2 color
+0x21905617,车顶材质,Roof surface finish
+0x24CFF432,全车损伤印记,Body damage markings
+0x257F3440,发动机护架改色,Engine cage color
+0x25A87527,内饰缝线改色,Cabin stitching color
+0x26C6462D,发动机外壳细节改色,Engine casing detail color
+0x283E14F5,座椅弹簧改色,Seat spring color
+0x28474417,主动链轮2改色,Drive sprocket 2 color
+0x284D228F,车身覆盖件改色,Body cover color
+0x287B46B3,悬架叉臂改色,Suspension wishbones color
+0x2964C66A,应急灯,Emergency lighting
+0x29653E61,制动盘,Brake rotor selection
+0x29D37C44,主甲板,Main deck surface
+0x2A69584D,发动机磨损状态,Engine wear level
+0x2A8F6816,踏板改色,Cabin pedals color
+0x2AA9244F,玻璃水壶改色,Washer tank color
+0x2AE1E728,顶吧横杆改色,Strut brace bar color
+0x2B81A780,气门嘴帽,Tire valve cover
+0x2C1F40EC,货厢外壳,Cargo bed exterior
+0x2C29EA96,轮胎磨损状态,Tire wear level
+0x2D2F5CAB,前拖车钩装饰,Front tow point trim
+0x2E3ACCE1,全车脚垫布局,Cabin mat arrangement
+0x3101A733,货厢底架,Bed support frame
+0x3140AEBB,座椅外侧改色,Cabin seat outer color
+0x314A8679,车轴螺母改色,Suspension axle nut color
+0x315DDFC7,货厢衬垫材质,Cargo bed lining
+0x32B9A4E1,门内饰板,Inner door panel
+0x33AA7C14,内饰滚边改色,Cabin piping color
+0x33DBDD21,车把手柄改色,Handlebar levers color
+0x34396D26,门板嵌件改色,Cabin doorcard insert color
+0x349B3AB8,上部船体1改色,Upper hull 1 color
+0x3555AC1C,前翼改色,Front wing color
+0x357978A1,轮辋螺栓2,Rim fasteners 2
+0x35C96218,行李厢灯,Trunk lighting
+0x369585AA,车轮磨损状态,Wheel wear level
+0x36CEDDE9,座椅中央改色,Cabin seat center color
+0x36F56C5C,旋翼尖端改色,Rotor tip color
+0x378B60FA,旋翼叶片改色,Rotor blade color
+0x37BFAFD8,防滑垫2改色,Cabin grip mat 2 color
+0x37F76518,轮辋3高光颜色,Rim 3 highlight color
+0x384C3AFF,门板下部改色,Cabin lower door color
+0x3997FAD5,挡把头,Gearshift knob
+0x3B15E7E2,车顶横杆警报器1,Roof bar siren 1
+0x3CD412B5,动力／推进装置改色,Engine power/thrust color
+0x3D40B0E3,发动机皮带轮改色,Engine pulleys color
+0x3DAFD9EE,车顶横杆警报器1,Roof bar siren 1
+0x3DB70C13,缸体盖改色,Engine block cover color
+0x3E34681F,喇叭,Vehicle horn
+0x3E6B7CF0,方向盘细节改色,Steering wheel detail color
+0x3EA0A2CD,传动护盖改色,Drive cover color
+0x3F2BD4EE,车头碗组改色,Headset color
+0x3F347673,左侧工具箱,Left tool storage
+0x3FFE47CA,发动机缸体改色,Engine block color
+0x405525E9,车把改色,Handlebar color
+0x411ED897,音效,Audio effects
+0x41504F3F,轮辋正面2,Rim face 2
+0x41727B85,发动机外壳细节改色,Engine casing detail color
+0x41842DC9,内饰附加件,Cabin add-ons
+0x41B9EDE0,中央通道改色,Cabin tunnel color
+0x41D16C7E,内饰主镶板改色,Cabin main inlay color
+0x4244D62E,门板上部改色,Cabin upper door color
+0x428C78D4,货厢踏板,Cargo bed footstep
+0x42A54BA9,后杠警报器,Rear bumper siren setup
+0x42E78D49,顶部照明灯,Overhead lighting
+0x46029AC1,飞行器支腿改色,Aircraft legs color
+0x4673C99F,牵引鞍座改色,Fifth wheel plate color
+0x471A2AC0,缸体螺栓改色,Engine block bolts color
+0x473DDC0C,分流器,Aero splitter
+0x47F43D92,进气系统铸造底座改色,Induction cast base color
+0x48C6959E,变速箱盖改色,Transmission cover color
+0x49761481,旋翼桨毂改色,Rotor hub color
+0x4ACFF0EB,座椅摆件,Seat-mounted items
+0x4BA8C802,辅助灯,Auxiliary lamps
+0x4C023413,牌照灯,Number plate lighting
+0x4D873B26,机油箱改色,Engine oil tank color
+0x4DB8D124,货厢帘布,Bed side curtain
+0x4F76BD87,前灯罩,Headlamp shields
+0x4FD7AD01,轮辋螺栓1,Rim fasteners 1
+0x4FDCEC19,轮辋1漆种,Rim 1 paint finish
+0x511B683B,前杠贴纸,Front bumper decals
+0x52572AAD,座椅布局,Seating layout
+0x526BDF44,货厢踏板面,Bed step surface
+0x52B492A1,前部霓虹灯,Front neon lighting
+0x53993351,备用座椅改色,Cabin seat spare color
+0x53A49CE6,门板中部改色,Cabin middle door color
+0x53FC9B85,主动链轮改色,Drive sprocket color
+0x5405652C,后杠配件,Rear bumper add-ons
+0x5421DE2E,发动机软管2改色,Engine hoses 2 color
+0x542B6530,内饰磨损状态,Cabin wear level
+0x55B394D5,舵改色,Rudder color
+0x55D7632D,导风板,Air deflector panels
+0x55EC5A10,悬架行程部件改色,Suspension travel color
+0x562E47CD,油箱改色,Fuel tank color
+0x568C4DC1,仪表台下部改色,Cabin lower dashboard color
+0x56E673E1,悬架弹簧改色,Coil spring color
+0x578961CD,方向盘改色,Steering wheel color
+0x57B0400E,充气浮管改色,Inflatable rib color
+0x57F3C1F7,识别标记,Identification markings
+0x58236DA8,点缀色2改色,Accent 2 color
+0x582E3D32,货厢磨损状态,Cargo bed wear
+0x584A4212,车架3改色,Frame 3 color
+0x58EBCB76,车架改色,Frame color
+0x59635323,前灯罩,Headlamp shields
+0x59682587,座椅内侧改色,Cabin seat inner color
+0x59F17AF5,发动机线束改色,Engine cables color
+0x5A4394AB,侧裙分流器／扩散器,Side skirt aero elements
+0x5BF3AA11,左前座椅,Front left seat
+0x5C752A1D,座管改色,Seat post color
+0x5C7C3767,飞轮组2改色,Gear cassette 2 color
+0x5D32DCEC,座椅靠背改色,Cabin seat back color
+0x5DCA04FB,涉水喉主体改色,Snorkel body color
+0x5DCF79C3,贴花与覆盖图案,Body graphics and overlays
+0x5DD71156,编织管接头改色,Braided fittings color
+0x5DEA4CAC,轮辋2颜色,Rim 2 color
+0x5E915549,制动液壶盖改色,Brake reservoir cap color
+0x5EA03F6E,软顶材质,Soft roof fabric
+0x5F0DF297,防滚笼改色,Roll cage color
+0x5FF2DA19,货厢帘布绑带,Curtain ties for cargo bed
+0x607E72FF,气管1改色,Airline 1 color
+0x608B6C57,车顶改装灯,Roof-mounted lights
+0x610A5726,底盘底板改色,Chassis underbody color
+0x612A663C,车轴螺母2改色,Suspension axle nut 2 color
+0x6141E232,制动液壶改色,Brake reservoir color
+0x622AF853,发动机推杆改色,Engine pushrod color
+0x624C7A83,发动机软管1改色,Engine hoses 1 color
+0x626A2997,货厢附加件,Extra bed fittings
+0x632B6F33,轮辋内筒,Inner rim barrel
+0x635872AA,前防撞杠附加件,Front guard add-ons
+0x64D54871,车撑2改色,Kickstand 2 color
+0x656609AA,空滤外壳改色,Air filter casing color
+0x65FD05FF,船舱内壁3改色,Inner hull 3 color
+0x66B04BCF,飞轮组1改色,Gear cassette 1 color
+0x66E18121,旋翼条纹2改色,Rotor stripe 2 color
+0x673756C7,车顶涂装,Roof graphics
+0x675A0206,旋翼条纹4改色,Rotor stripe 4 color
+0x6791DBB5,第四色漆面效果,Fourth paint finish type
+0x690DC8AD,挡把头改色,Cabin shifter top color
+0x69D2023B,第五色高光颜色,Fifth paint highlight color
+0x6AA21B5A,货厢配件涂装,Graphics for bed accessories
+0x6B020859,轮辋嵌件,Rim insert selection
+0x6D7226E5,全车身改装,Complete body conversion
+0x6DDF749B,改装套件／组合包,Modification packages
+0x6E603220,后翼改色,Rear wing color
+0x6F176FAC,车架2改色,Frame 2 color
+0x6F306FBD,内饰包覆件2改色,Cabin upholstery 2 color
+0x6F3BF3CB,内饰装饰件2改色,Cabin decor 2 color
+0x6F642B5A,轮辋正面1,Rim face 1
+0x7029E21B,前杠配件,Front bumper add-ons
+0x707A6C65,车顶配件,Roof fittings
+0x70E9B2A7,贴花与覆盖图案,Body graphics and overlays
+0x71101F81,点缀色1改色,Accent 1 color
+0x72764034,尾箱2改色,Rear storage box 2 color
+0x72C8FC3A,仪表台改色,Cabin dashboard color
+0x73124811,制动管路改色,Brake lines color
+0x7312665E,前叉上段2改色,Upper fork 2 color
+0x731D1927,底盘护板,Underbody protection plate
+0x7325A050,船舱内壁4改色,Inner hull 4 color
+0x737522EC,发动机风扇改色,Engine fan color
+0x73807192,车顶进气口,Roof air intake
+0x73CEB82F,悬架减振器改色,Shock absorber color
+0x74AD8E42,中部挡泥皮,Center splash flaps
+0x7570E9F7,车身外壳,Vehicle body shell
+0x758B5C65,后链轮改色,Rear sprocket color
+0x76CB71B7,前保险杠复原,Front bumper restoration
+0x76EA25FC,轮辋侧面2,Rim side 2
+0x785EDA9F,货厢底板,Cargo bed floor
+0x792725AC,旋翼条纹3改色,Rotor stripe 3 color
+0x794FFFD3,摩托车前轮气动罩,Motorcycle front wheel aero shield
+0x795A553B,贴花与覆盖图案,Body graphics and overlays
+0x7B77A566,发动机外壳改色,Engine casing color
+0x7C4F4786,车轴螺栓端头改色,Axle bolt tip color
+0x7CBF2DCE,发动机皮带改色,Engine belt color
+0x7E6C1601,下部船体改色,Lower hull color
+0x8148D888,离合器盖2改色,Engine clutch cover 2 color
+0x815F9AAD,轮辋2漆种,Rim 2 paint finish
+0x82BF5C08,旗杆灯,Illuminated whip poles
+0x83133978,旋翼条纹5改色,Rotor stripe 5 color
+0x838441F1,轮辋3颜色,Rim 3 color
+0x8408DE6E,车把手柄护罩改色,Handlebar lever guard color
+0x85BCBEED,方向盘中央改色,Steering wheel center color
+0x85BE39BE,轮胎,Tire selection
+0x864E173B,车内操控件改色,Cabin controls color
+0x866BE5DA,顶吧底座改色,Strut brace mount color
+0x86795AFC,货厢配件,Cargo bed accessories
+0x8753C8C4,船舱内壁5改色,Inner hull 5 color
+0x88084838,轮辋侧面1,Rim side 1
+0x884C42EB,整流罩2改色,Fairing 2 color
+0x8A28644C,警用电台扫描模式,Police radio scanner mode
+0x8A2D1486,轮毂中心装饰,Hub detailing
+0x8A376729,排气隔热带改色,Exhaust heatwrap color
+0x8A632329,车轮气动罩改色,Wheel aero cover color
+0x8A6E4EE1,船舱内壁1改色,Inner hull 1 color
+0x8AC08784,轮辋1颜色,Rim 1 color
+0x8BE1DC83,发动机罩改色,Engine cover color
+0x8D0CF489,引擎盖配件,Hood add-ons
+0x8D131E1F,散热器翅片改色,Radiator fins color
+0x8DBD8531,油底壳护板改色,Sump guard color
+0x8DEEC911,货厢附加件涂装,Graphics for extra bed fittings
+0x906239ED,下部船体改色,Lower hull color
+0x90BB6343,内饰布局,Cabin layout
+0x9184B469,内饰包覆件3改色,Cabin upholstery 3 color
+0x91FE3728,发动机链条改色,Engine chain color
+0x924525B6,气缸盖罩改色,Engine cylinder head cover color
+0x93574412,方向盘回正标记改色,Steering wheel marker color
+0x93F3DCEF,旋翼条纹1改色,Rotor stripe 1 color
+0x93F5716C,拖钩物理组件,Physical tow hook object
+0x960A3BB8,船舱顶灯,Boat cabin roof lights
+0x96E85435,轮辋切削面,Machined rim surface
+0x971DA1A1,霓虹灯,Neon setup
+0x977B3A4E,制动卡钳2,Brake caliper selection 2
+0x9783690B,船舱内壁2改色,Inner hull 2 color
+0x9791C476,内饰装饰件1改色,Cabin decor 1 color
+0x9795F416,车顶外部配件,External roof fittings
+0x97AE3DC1,旋翼尖端改色,Rotor tip color
+0x9896084E,凸轮轴盖改色,Engine cam cover color
+0x98C53C77,消声器外套改色,Exhaust muffler sleeve color
+0x99998905,离合器盖改色,Engine clutch cover color
+0x9ACA4C08,前拨链器改色,Front gear derailleur color
+0x9AFF25D8,排气隔热罩改色,Exhaust heat shield color
+0x9B0DF510,轮辋1碳纤维类型,Rim 1 carbon finish
+0x9B4EA8B2,发动机电磁阀改色,Engine solenoid color
+0x9B6AAAAC,装饰件2表面改色,Cabin decor 2 surfaces color
+0x9CA144B6,操纵握把改色,Cabin control grips color
+0x9CCCECF7,旋翼条纹1改色,Rotor stripe 1 color
+0x9E5F49F1,摩托车后轮气动罩,Motorcycle rear wheel aero shield
+0x9E63D3EB,中央扶手改色,Cabin middle arm rest color
+0x9F20AA3F,轮毂中心盖,Hub cap
+0x9FF02482,统一胎侧高度,Shared tire sidewall height
+0xA00E9BB6,内饰主织物颜色,Main cabin fabric color
+0xA065F82A,扶手栏杆改色,Handrails color
+0xA0E24659,侧防撞杆绑带2改色,Nerfbar strap 2 color
+0xA16C65A6,货厢侧防护件,Cargo bed side protection
+0xA179E2A2,车架脚踏改色,Chassis footrest color
+0xA228DD7A,下部船体改色,Lower hull color
+0xA236078C,气缸散热片改色,Engine cylinder fins color
+0xA239AC32,前后车牌,Front and rear number plates
+0xA2489F08,车内主地板改色,Cabin primary flooring color
+0xA308CA35,后保险杠复原,Rear bumper restoration
+0xA4148D12,排气尾嘴改色,Exhaust tips color
+0xA4A1D57E,悬架弹簧改色,Coil spring color
+0xA7088DC4,货厢内侧板,Inner walls of cargo bed
+0xA72352C8,空气滤芯改色,Air filter element color
+0xA8002722,凸轮轴盖2改色,Engine cam cover 2 color
+0xA87D9C47,后副翼改色,Rear aileron color
+0xA8C0C98E,右侧工具箱,Right tool storage
+0xA90BDA68,货厢灯2,Bed lighting 2
+0xA9F7760A,外部顶灯,Exterior overhead lighting
+0xAACA74E4,侧裙／踏板警报器,Siren mounts on skirts or steps
+0xAACE9DA3,轮辋装饰线,Rim pinstripe
+0xAAFBAEAB,编织软管改色,Braided hose color
+0xAB67274F,顶篷材质,Canopy fabric or finish
+0xAC7FB019,传动系统盖改色,Engine transmission cover color
+0xAE325B2A,车撑1改色,Kickstand 1 color
+0xAE729CC4,统一气动罩,Shared aero cover setting
+0xAF8116C5,尾部方向舵改色,Aircraft tail rudder color
+0xB05E2751,右前座椅,Front right seat
+0xB145A2D2,防滑垫1改色,Cabin grip mat 1 color
+0xB19D1D1C,防滚笼软垫改色,Roll cage padding color
+0xB2B56355,车外装饰灯,Exterior accent lighting
+0xB32AEA33,前杠风刀,Front bumper dive planes
+0xB37A7AC2,侧挂包改色,Cabin saddlebag color
+0xB3D79042,副甲板,Second deck surface
+0xB484E92B,链条护罩改色,Chain guard color
+0xB4E0AA5F,轮辋1漆种,Rim 1 paint finish
+0xB50F45C4,曲柄组改色,Crankset color
+0xB53D0901,分电器改色,Distributor color
+0xB5E4332E,尾箱改色,Rear storage box color
+0xB60B7D76,内饰包覆件1改色,Cabin upholstery 1 color
+0xB93C5532,右侧头枕贴纸,Right headrest decals
+0xB99A4692,贴花与覆盖图案,Body graphics and overlays
+0xB9C3D96F,底盘护板,Exterior skid protection
+0xBA158183,底盘复原,Chassis restoration
+0xBA841972,前挡泥皮,Front splash flaps
+0xBC4F2490,牙盘改色,Chainring color
+0xBD76CDAD,发动机链条改色,Engine chain color
+0xBE7E6E4D,舷内／舷外,Inboard or outboard setup
+0xBE94AF7F,整流罩3改色,Fairing 3 color
+0xBFDA0468,侧防撞杆绑带1改色,Nerfbar strap 1 color
+0xBFE03518,发动机镀铬件改色,Engine chrome trim color
+0xC08740AD,外置防滚杆,External rollover bars
+0xC22B0BD3,主色漆面效果,Primary paint finish type
+0xC3D5DE34,外部绳索颜色,External rope color
+0xC56221AC,行李厢盖小尾翼,Trunk lid lip
+0xC62A212A,轮眉覆盖件,Arch cladding
+0xC687896E,旋翼叶片改色,Rotor blade color
+0xC6DF8239,滑橇底靴改色,Skid shoes color
+0xCA347ED4,车轴轮毂改色,Suspension axle hubs color
+0xCB17B540,车把护垫改色,Handlebar cushion color
+0xCC310145,橡胶饰条改色,Rubber trim color
+0xCC6118FA,前叉上段改色,Upper fork color
+0xCCA81837,尾灯,Rear lamp setup
+0xCD9DE464,霓虹灯,Neon lighting
+0xCDAC6FC5,车内扬声器改色,Cabin speaker color
+0xCE34FE6B,轮辋中心,Rim hub area
+0xCE8BAA69,机尾改色,Aircraft tail color
+0xCEDA968E,挡把防尘套改色,Cabin shift boot color
+0xCFEE8114,内部框架改色,Cabin framework color
+0xCFF57158,前叉下段改色,Lower fork color
+0xD0085517,旋翼条纹2改色,Rotor stripe 2 color
+0xD0A6F538,侧面霓虹灯,Side neon lighting
+0xD0A80A29,内饰副镶板改色,Cabin secondary inlay color
+0xD0FABDA3,转向灯色调,Turn signal tint
+0xD1181C95,船体水线改色,Hull waterline color
+0xD18BE0E5,旋翼顶部1改色,Rotor top 1 color
+0xD1B174EA,上部船体4改色,Upper hull 4 color
+0xD1E526FB,货厢内部横撑,Inner cargo bed bracing
+0xD2A05E53,货厢灯罩,Bed lamp shields
+0xD2EAE9D0,顶篷导轨改色,Canopy rails color
+0xD3E631B2,转向灯色调,Turn signal tint
+0xD418625E,底盘,Chassis setup
+0xD489479D,安全带改色,Cabin seat belts color
+0xD4C4E6B3,船舱顶1改色,Hull roof 1 color
+0xD4C85B8C,后座靠背架改色,Passenger backrest color
+0xD50A60DF,驾驶舱顶灯,Cockpit roof lights
+0xD56EB2A0,仪表面板改色,Instrument panel color
+0xD57F5359,贴花与覆盖图案,Body graphics and overlays
+0xD5EAF751,进气系统底座改色,Induction base color
+0xD628C6AD,内饰配件,Cabin accessories
+0xD663824D,发动机塑料件改色,Engine plastic color
+0xD6CE2887,护板支架改色,Guard support color
+0xD76A707F,减振器储液罐改色,Suspension shock reservoir color
+0xD9F8C9BF,玻璃,Glazing
+0xDA3A9A24,装饰件2饰条改色,Cabin decor 2 trims color
+0xDA607094,车内地毯改色,Cabin carpet color
+0xDAC61157,前副翼改色,Front aileron color
+0xDAF5042E,多用途部件,Utility equipment
+0xDB0D6047,轮辋3漆种,Rim 3 paint finish
+0xDB53D7FF,货厢金属管,Cargo bed tubing
+0xDBA01671,前大灯,Headlamp setup
+0xDBAA018F,传动螺栓2改色,Drive bolts 2 color
+0xDC11DF63,旋翼桨毂盖改色,Rotor hub cap color
+0xDC126C27,车顶配件底座,Roof accessory mount
+0xDD2C2B3B,船体防撞条改色,Hull bumper strip color
+0xDD31E7F9,车把夹座改色,Suspension handlebar clamp color
+0xDD63A61F,轮辋2高光颜色,Rim 2 highlight color
+0xDD9E4400,第三色漆面效果,Third paint finish type
+0xDDF53267,玻璃水壶盖改色,Washer cap color
+0xDE13880B,行李厢内部改装,Trunk interior options
+0xDE5C25CA,车轴螺栓改色,Axle bolt color
+0xDF2C750A,油箱盖改色,Fuel cap color
+0xDF31EC9D,旋翼底部改色,Rotor bottom color
+0xE114E59A,悬架摇臂改色,Suspension swingarm color
+0xE1E4BC6B,发动机外壳细节改色,Engine casing detail color
+0xE2067662,整流罩1改色,Fairing 1 color
+0xE30A7B55,后转向灯,Rear turn signals
+0xE3285A0D,车内顶灯,Cabin ceiling lamps
+0xE6190438,车牌底座,Number plate mount
+0xE6379DDC,前叉下段2改色,Lower fork 2 color
+0xE646752C,扩散器,Aero diffuser
+0xE6C55472,乙烯基车顶材质,Vinyl roof finish
+0xE74062BD,散热器外壳改色,Radiator housing color
+0xE741F608,气缸散热片边缘改色,Engine cylinder fin edge color
+0xE7D30D73,旋翼顶部2改色,Rotor top 2 color
+0xE8CB93ED,后轮胎侧更换,Rear tire sidewall selection
+0xE8EA14FC,货厢侧护栏,Bed side rail
+0xE8EA93AA,制动灯,Stop lamps
+0xE91087D1,炮塔1,Turret setup 1
+0xE9E16D84,后杠贴纸,Rear bumper decals
+0xEB5804E9,装饰件1表面改色,Cabin decor 1 surfaces color
+0xED820980,排气消声器改色,Exhaust muffler color
+0xED919164,船体防撞件改色,Hull bumpers color
+0xEE1BBDF0,车把端头改色,Handlebar end/tip color
+0xEE557CC2,后制动盘,Rear brake rotors
+0xEF0E2FA3,上部船体2改色,Upper hull 2 color
+0xF0C79F47,排气尾嘴改色,Exhaust tips color
+0xF1010AE0,轮辋外筒,Outer rim barrel
+0xF1EA1F74,其他外置警报器2,Other external sirens 2
+0xF225A922,货物固定区,Cargo attachment area
+0xF301BB67,货厢侧板,Cargo bed sides
+0xF3A7176C,右侧踏板,Right running boards
+0xF3B1D1AB,车内氛围灯,Cabin accent lighting
+0xF49F3C7D,悬架车轴改色,Suspension axles color
+0xF4CE9BF2,整流罩4改色,Fairing 4 color
+0xF50312CD,轮辋背板,Rim backing plate
+0xF665AA7A,主车身贴纸,Main body decals
+0xF6D94904,底盘额外损伤效果,Additional chassis damage effect
+0xF7474015,上部船体3改色,Upper hull 3 color
+0xF77D2A3E,炮塔,Turret setup
+0xF8451DD4,轮毂中心装饰,Hub detailing
+0xF9391309,内饰条1改色,Cabin trim 1 color
+0xF9468234,发动机SP盖改色,Engine SP cover color
+0xFA5BC941,车顶外部附加件,External roof mounts
+0xFA8D87CE,化油器改色,Engine carburettor color
+0xFADD2CD0,发动机连接件改色,Engine fittings color
+0xFB87B9B9,后轮胎面更换,Rear tire tread selection
+0xFC3B839F,起落架改色,Landing gear color
+0xFCA9414C,行李厢盖／尾门复原,Trunk lid or tailgate restoration
+0xFCC8E95D,变速箱改色,Transmission color
+0xFCFD9326,下部船体改色,Lower hull color
+0xFD12DC55,机鼻改色,Aircraft nose color
+0xFD5446D9,第五色漆面效果,Fifth paint finish type
+0xFD903EB7,统一胎侧高度,Shared tire sidewall height
+0xFEE28844,内饰条布局,Cabin trim layout
+0xFF4FB4A6,车顶附加件,Roof mounting options
+0xFFAA811F,倒车灯,Reverse lamps
+0xFFC32560,整流罩螺栓改色,Fairing bolts color

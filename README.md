@@ -1,28 +1,27 @@
 # GTA VI Vehicle Mod Slots
 
-A bilingual reference for GTA VI vehicle customization slot hashes, based on in-game testing and documented research.
+**[Search all 527 slots / 查询全部 527 个槽位](all-slots.csv)**
 
-**527 unique slot hashes · English / 简体中文 · Compiled by cj0104**
+A bilingual reference for GTA VI vehicle customization slot hashes, based on in-game testing and documented research. Open the full table and search for the eight digits after `0x`, including leading zeros. Use **Download raw file** on the CSV page to save a copy.
 
-Use the eight hexadecimal digits after `0x` to look up a customization slot. Keep leading zeros. Each hash appears once across the seven CSV files. The names describe the slot’s likely function. They are not guaranteed internal names or official menu text. This reference contains no trainer, game files or installable modifications.
+这份中英文对照库供玩家和开发者查询载具改装槽位。打开总表，搜索 `0x` 后的八位十六进制编号，保留前导零。点击 CSV 页面上的下载按钮即可保存。名称描述功能，不代表官方菜单或内部命名。仓库不含修改器或游戏文件。
 
-这份独立对照库供改装玩家和开发研究者查询槽位。请按 `0x` 后的八位十六进制编号查找，保留前导零。七份 CSV 共 527 条，每个槽位仅出现一次。中英文名称描述功能，不代表官方菜单或内部命名。仓库仅提供参考资料，不包含修改器、游戏文件或安装包。
+## Tables / 表格索引
 
-## Index / 分组索引
-
-| File / 文件 | Rows / 条数 | Basis / 依据 |
+| Table / 表格 | Rows / 条数 | Coverage / 范围 |
 |---|---:|---|
-| [Research / 研究整理](research.csv) | 475 | Functional descriptions and Chinese translations informed by GTA VI Explorer. Individual evidence is incomplete. 依据 Explorer 公开槽位资料整理及自译，未逐项保留验证记录。 |
-| [Hands-on / 实机观察](observations/01_Hands-on.csv) | 27 | Observed in single-player testing. 单机实测记录。 |
-| [Options / 截图选项](observations/02_Options.csv) | 5 | Names inferred from visible choices. 截图中的选项支持命名，未确认全部效果。 |
-| [Reports / 玩家记录](observations/03_Reports.csv) | 6 | Reported functions with no recorded test method. 已记录功能，验证方式未留档。 |
-| [Confirmations / 既有名称复核](observations/04_Confirmations.csv) | 6 | Existing labels checked in game, including body and lamp finishes. 实测复核车身外壳与灯具材质，不主张首次发现。 |
-| [Restore / 复原选项](observations/05_Restore.csv) | 4 | Interpretation of menu options. 依据选项推断，效果未完全确认。 |
-| [Tentative / 暂定](tentative.csv) | 4 | Unconfirmed functions. 仅供进一步验证。 |
+| [All slots / 总表](all-slots.csv) | **527** | Every hash once, sorted by hash / 按编号升序排列，每个槽位一行 |
+| [Explorer cross-checks / Explorer 核对](explorer-verified.csv) | 443 | No substantial discrepancy identified in the overall review / 整体核对中未发现明显偏差，沿用原功能含义 |
+| [Independent contributions / 独立补充与修订](independent-contributions.csv) | 76 | Additional names, observations and corrected interpretations / 独立命名、观察记录与功能含义修订 |
+| [Inferred and unconfirmed / 推断与待确认](inferred-and-unconfirmed.csv) | 8 | Four Restore options and four tentative labels / 四项复原选项与四项暂定名称 |
 
-I checked most of these 527 names in game and recorded and corrected the discrepancies I found. The five [observation files](observations/) contain 48 additions and confirmations with individual notes. I also checked names in the research group, but did not keep a separate test record for every entry. Some observations confirm earlier research. A match on one vehicle does not establish that the same label applies to every model.
+The three category tables divide the full table without overlap. I checked most names in game and recorded and corrected discrepancies. I did not retain individual evidence for every entry. The Explorer group reflects an overall review. Evidence for contributions includes direct testing, screenshot options and player reports, sometimes without a recorded test method. Translation alone does not count as an independent contribution. No claim of first discovery is made.
 
-527 条名称中，大部分已由我在游戏内核对，发现的偏差已记录并修正。五份个人记录中的 48 条是有逐条记录的补充与确认，部分槽位已有公开研究。研究整理组也包含实机核对过的名称，但没有为每条都保留可复核的证据。某辆车的验证结果不保证适用于所有车型。
+三个分类表互不重复，合起来正好是总表。我在游戏中核对了大部分名称，发现的偏差已记录并修正。Explorer 组反映整体核对结果，未逐项保留可复核证据。独立补充与修订组包括实测、截图选项佐证和玩家记录，部分未记录具体验证方式。单纯翻译不计作独立贡献，也不主张首次发现。
+
+Of 48 individually documented records, four Restore entries are in the inferred group. The remaining 44 overlap with eight of the 40 material corrections, giving 76 unique contributions. A result on one vehicle may not apply to every model.
+
+原有 48 条逐项记录中的 4 条复原项归入推断组。剩余 44 条与 40 条材质修订重合 8 条，去重后共 76 条。单一车型的验证结果未必适用于其他车型。
 
 ## Reading the labels / 名称说明
 
@@ -39,14 +38,20 @@ cj0104 的个人实测与研究基于 GTA VI Xbox 版 v1.0.2.1。平台差异、
 
 ## Sources and rights / 来源与权利
 
-Thanks to Mic Scripts for the [GTA VI Explorer slot list](https://six.mics.dev/vehicle-mods#slots) and [source notes](https://six.mics.dev/about), and to the Kerosene contributors for the [slot database](https://kerosene.gg/research/database/vehicle-mod-slots/) and [v0.15.6-alpha reference](https://github.com/ACDevkit/Kerosene/tree/v0.15.6-alpha). Compared on 2026-12-31. Research rows use factual identifiers and independently worded descriptions. No original database export is included.
+Thanks to Mic Scripts for the [GTA VI Explorer slot list](https://six.mics.dev/vehicle-mods#slots) and [source notes](https://six.mics.dev/about), and to the Kerosene contributors for the [slot database](https://kerosene.gg/research/database/vehicle-mod-slots/) and [v0.15.6-alpha reference](https://github.com/ACDevkit/Kerosene/tree/v0.15.6-alpha). Compared on 2026-12-31. Explorer-based rows use factual identifiers and independently worded descriptions. No original database export is included.
 
-感谢 Mic Scripts 的 GTA VI Explorer 槽位资料及来源说明，也感谢 Kerosene 贡献者提供槽位库与版本参考。资料对照日期为 2026-12-31。研究组使用事实性编号与另行撰写的简短描述，未附第三方原始数据文件。
+感谢 Mic Scripts 的 GTA VI Explorer 槽位资料及来源说明，也感谢 Kerosene 贡献者提供槽位库与版本参考。资料对照日期为 2026-12-31。Explorer 核对组使用事实性编号与另行撰写的简短描述，未附第三方原始数据文件。
 
-Compilation, translations and personal research notes by **cj0104**. Third-party rights remain with their respective holders. No explicit redistribution license was found on the Explorer pages consulted. Kerosene’s MIT code license does not license Explorer data. This repository grants no license to third-party material and has no blanket license.
+Third-party rights remain with their respective holders. No explicit redistribution license was found on the Explorer pages consulted. Kerosene’s MIT code license does not license Explorer data. This repository grants no license to third-party material and has no blanket license.
 
-整理、翻译和个人实测记录署名 **cj0104**。第三方权利归各自权利人。所查 Explorer 公开页面未见明确转载授权。Kerosene 代码的 MIT 许可不适用于 Explorer 数据。本库不对第三方资料作出授权，也未设置覆盖全库的统一许可。
+第三方权利归各自权利人。所查 Explorer 公开页面未见明确转载授权。Kerosene 代码的 MIT 许可不适用于 Explorer 数据。本库不对第三方资料作出授权，也未设置覆盖全库的统一许可。
 
 This is an unofficial, independent research project and is not affiliated with or endorsed by Rockstar Games or Take-Two Interactive.
 
 本项目为非官方独立研究，与 Rockstar Games 或 Take-Two Interactive 无隶属关系，也未获其背书。
+
+## Credits / 署名
+
+**cj0104** conducted the research and in-game verification. **ChatGPT and OpenAI Codex** assisted with organization, translation and publication.
+
+**cj0104** 负责资料研究与实机核验。**ChatGPT 和 OpenAI Codex** 协助整理、翻译与发布。
